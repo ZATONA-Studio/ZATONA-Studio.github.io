@@ -218,3 +218,4 @@ a.feature h3::after{content:"←";margin-inline-start:8px}
 
 /* ---------- Theme: Notchy ---------- */
 :root{--accent:#4b3fd6;--accent-soft:#d9d2ff;--stage-a:#8fd3ff;--stage-b:#a99bff;--stage-c:#6a5cf0}
+.app-stage .hero-phone{left:50%;transform:translateX(-50%);width:auto;height:94%;max-height:94%;bottom:0}
