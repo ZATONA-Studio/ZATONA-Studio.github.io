@@ -71,6 +71,7 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   -webkit-mask-composite:source-in;mask-composite:intersect}
 .ticket.notchy{background:#d9d2ff}
 .ticket.kidsworld{background:#cdeed6}
+.ticket.midnight{background:#f2c4c4}
 .ticket-main{display:flex;align-items:center;gap:28px;padding:34px 38px}
 .app-logo[src$="masareefna-app-icon-v2.png"]{padding:0;background:transparent}
 .app-logo{flex:none;width:112px;height:112px;object-fit:contain;border-radius:26px;background:#fff;padding:6px;box-shadow:0 14px 22px -10px #0b1f3a40}
