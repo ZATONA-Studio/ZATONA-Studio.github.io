@@ -218,4 +218,13 @@ a.feature h3::after{content:"←";margin-inline-start:8px}
 
 /* ---------- Theme: مصاريفنا ---------- */
 :root{--accent:#8b2a56;--accent-soft:#ffd3e2;--stage-a:#b79cff;--stage-b:#c58cff;--stage-c:var(--pink)}
-.brand-app img[src$="masareefna-logo.png"]{border-radius:10px;background:transparent;padding:0}
+.brand-app img[src$="masareefna-app-icon-v2.png"]{border-radius:10px;background:transparent;padding:0}
+
+/* ---------- Google Play badge ---------- */
+.app-title-row{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.play-badge{display:inline-block;line-height:0;transition:.2s}
+.play-badge img{display:block;height:44px;width:auto}
+.play-badge:hover{transform:translateY(-2px)}
+.page-hero .play-badge{margin-top:18px}
+@media(max-width:720px){.play-badge img{height:40px}}
+.hero-actions .play-badge{align-self:center}
