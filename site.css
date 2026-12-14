@@ -71,7 +71,6 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   -webkit-mask-composite:source-in;mask-composite:intersect}
 .ticket.notchy{background:#d9d2ff}
 .ticket.kidsworld{background:#cdeed6}
-.ticket.midnight{background:#f2c4c4}
 .ticket-main{display:flex;align-items:center;gap:28px;padding:34px 38px}
 .app-logo[src$="masareefna-app-icon-v2.png"]{padding:0;background:transparent}
 .app-logo{flex:none;width:112px;height:112px;object-fit:contain;border-radius:26px;background:#fff;padding:6px;box-shadow:0 14px 22px -10px #0b1f3a40}
@@ -84,7 +83,6 @@ a:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
 .links a::after{content:"←";margin-inline-start:6px}
 .ticket-stub{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:20px;border-inline-start:3px dashed #ffffff90;background:#8b2a56;color:#fff}
 .ticket.notchy .ticket-stub{background:var(--ink);color:var(--sun)}
-.ticket.midnight .ticket-stub{background:var(--ink);color:var(--sun)}
 .ticket-stub small{font-weight:800;letter-spacing:3px;font-size:.72rem;opacity:.8}
 .ticket-stub b{font-size:3.6rem;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums}
 .barcode{display:block;width:120px;height:38px;margin-top:8px;opacity:.9;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 5px,currentColor 5px 6px,transparent 6px 10px,currentColor 10px 13px,transparent 13px 15px)}
@@ -219,3 +217,11 @@ a.feature h3::after{content:"←";margin-inline-start:8px}
 @media(max-width:720px){.features.two{grid-template-columns:1fr;margin-bottom:60px}}
 .feature .btn{margin-top:14px;padding:8px 22px}
 .feature p a{color:var(--ink);font-weight:800}
+
+/* ---------- Google Play badge ---------- */
+.app-title-row{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.play-badge{display:inline-block;line-height:0;transition:.2s}
+.play-badge img{display:block;height:44px;width:auto}
+.play-badge:hover{transform:translateY(-2px)}
+.page-hero .play-badge{margin-top:18px}
+@media(max-width:720px){.play-badge img{height:40px}}
