@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="طيار الحتة (Tayar El Hetta) — لعبة توصيل طلبات بالموتوسيكل في حي مصري" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>طيار الحتة | Tayar El Hetta</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+
+      <div id="hud" class="hud">
+        <div class="hud-top">
+          <div class="chip chip-stage">
+            <span class="chip-label">المرحلة</span>
+            <span class="chip-value" id="stage-value">1 — تدريب</span>
+          </div>
+          <div class="hud-top-end">
+            <div class="chip chip-muted" id="distance-chip">
+              <span class="chip-label">المسافة</span>
+              <span class="chip-value" id="distance-value">٠ م</span>
+            </div>
+            <button id="btn-pause" class="icon-btn" type="button" aria-label="إيقاف مؤقت">
+              <span class="pause-glyph"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hud-bottom">
+          <div class="speedo" id="speedo">
+            <span class="speedo-value" id="speed-value">٠</span>
+            <span class="speedo-unit">كم/س</span>
+          </div>
+        </div>
+
+        <div id="toast" class="toast" role="status"></div>
+        <div id="flash" class="flash"></div>
+      </div>
+
+      <div id="touch-controls" class="touch-controls" hidden>
+        <div class="pad pad-steer">
+          <button class="tbtn" type="button" data-act="left" aria-label="شمال">◀</button>
+          <button class="tbtn" type="button" data-act="right" aria-label="يمين">▶</button>
+        </div>
+        <div class="pad pad-drive">
+          <button class="tbtn tbtn-brake" type="button" data-act="brake" aria-label="فرامل">فرامل</button>
+          <button class="tbtn tbtn-gas" type="button" data-act="gas" aria-label="غاز">غاز</button>
+        </div>
+      </div>
+
+      <div id="start-overlay" class="overlay">
+        <div class="panel">
+          <div class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 512 512" width="72" height="72">
+              <rect width="512" height="512" rx="96" fill="#0b1220" />
+              <circle cx="150" cy="330" r="62" fill="none" stroke="#ff6b35" stroke-width="22" />
+              <circle cx="362" cy="330" r="62" fill="none" stroke="#ff6b35" stroke-width="22" />
+              <path
+                d="M150 330 L214 226 L300 226 L362 330"
+                fill="none"
+                stroke="#2ec4b6"
+                stroke-width="24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect x="232" y="150" width="96" height="76" rx="16" fill="#f4c04f" />
+            </svg>
+          </div>
+          <h1 class="logo">طيار الحتة</h1>
+          <p class="tagline">طيار دليفري في حي مصري</p>
+          <p class="stage-line">المرحلة الأولى: القيادة في شارع واحد</p>
+          <button id="btn-start" class="primary-btn" type="button">ابدأ القيادة</button>
+          <div class="hint">
+            <p><b>على الكمبيوتر:</b> الأسهم أو WASD للقيادة، مسافة للفرامل، P للإيقاف المؤقت.</p>
+            <p><b>على الموبايل:</b> أزرار الغاز والفرامل والشمال واليمين على الشاشة.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="pause-overlay" class="overlay" hidden>
+        <div class="panel panel-small">
+          <h2 class="panel-title">إيقاف مؤقت</h2>
+          <button id="btn-resume" class="primary-btn" type="button">استمرار</button>
+          <button id="btn-restart" class="ghost-btn" type="button">من أول الشارع</button>
+          <p class="best-line">أحسن مسافة: <span id="best-distance">0</span> م</p>
+          <div class="hint hint-tight">
+            <p>الطلبات والمحلات والجراج بتيجي في المراحل الجاية.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
