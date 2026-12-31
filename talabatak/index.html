@@ -7,15 +7,15 @@
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
     <meta name="theme-color" content="#0b1220" />
-    <meta name="description" content="طلباتك — لعبة توصيل طلبات بالموتوسيكل في حي مصري" />
+    <meta name="description" content="طيار الحتة — لعبة توصيل طلبات بالموتوسيكل في حي مصري" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <title>طلباتك</title>
+    <title>طيار الحتة</title>
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-B55d3H8i.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D7XqGbId.css">
+    <script type="module" crossorigin src="./assets/index-f300ctph.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-bq5Iy3XF.css">
   </head>
   <body>
     <div id="app">
@@ -31,6 +31,9 @@
             <div class="chip chip-muted" id="distance-chip">
               <span class="chip-label">المسافة</span>
               <span class="chip-value" id="distance-value">٠ م</span>
+            </div>
+            <div class="chip chip-fps" id="fps-chip">
+              <span class="chip-value" id="fps-value">-- FPS</span>
             </div>
             <button id="btn-pause" class="icon-btn" type="button" aria-label="إيقاف مؤقت">
               <span class="pause-glyph"></span>
@@ -78,13 +81,14 @@
               <rect x="232" y="150" width="96" height="76" rx="16" fill="#f4c04f" />
             </svg>
           </div>
-          <h1 class="logo">طلباتك</h1>
+          <h1 class="logo">طيار الحتة</h1>
           <p class="tagline">طيار دليفري في حي مصري</p>
           <p class="stage-line">المرحلة الأولى: القيادة في شارع واحد</p>
           <button id="btn-start" class="primary-btn" type="button">ابدأ القيادة</button>
           <div class="hint">
             <p><b>على الكمبيوتر:</b> الأسهم أو WASD للقيادة، مسافة للفرامل، P للإيقاف المؤقت.</p>
             <p><b>على الموبايل:</b> أزرار الغاز والفرامل والشمال واليمين على الشاشة.</p>
+            <p><a class="credits-link" href="./CREDITS.md">مصادر الأصول والرخص</a></p>
           </div>
         </div>
       </div>
