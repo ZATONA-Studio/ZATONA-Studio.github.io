@@ -1,0 +1,25 @@
+Delivery Scooter, Dusty Street revision | game GLB
+
+Scooter: Step-through commuter scooter by 3DAssets.dev
+Source: https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-commuter-scooter-6889697c
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Required attribution: None.
+
+Rider attribution:
+Food delivery rider (https://polyfork.dev/asset/food-delivery-rider-base) by Polyfork (https://polyfork.dev), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: resized and reposed for the scooter, pose baked into the mesh, combined with a CC0 scooter, and revised the normals and materials.
+
+File: delivery-scooter-dusty-street.glb
+9,962 triangles, no image textures, 359,192 bytes. The delivered GLB contains only the scooter and rider. The street in the gameplay-distance image is an illustrative render environment and is not part of the GLB.
+
+Core recolour controls (material name and starting sRGB hex value):
+- Rider_Top #303C3C
+- Rider_Trousers #3C382F
+- Rider_Helmet #B9AA90
+- Delivery_Box #AA713D
+- Scooter_Paint #4C766D
+- Scooter_Chrome #A4A6A2
+- Scooter_Trim #373734
+- Scooter_Tyres #282727
+Box piping and straps, helmet trim, and scooter satin-metal hardware are separate materials. Facial details alone keep their original vertex colors. Change each material's base color in the engine or the glTF baseColorFactor (linear RGB), without touching textures.
+
+The common DeliveryScooter root leans the whole scooter and rider. +Y up, +Z forward, wheel axles X. Nodes wheel-front and wheel-rear retain the original wheel-roll clip. The rider pose is static; there is no bundled steering animation.
